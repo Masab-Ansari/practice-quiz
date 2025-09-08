@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style .css">
+</head>
+<body>
+
+    <div class="main4">
+    <div class="main">
+        <h4 id="heading"></h4>
+        <div class="heading">
+        <h1>Knowledge Quizz</h1> 
+        <h2 style="margin-left: 40px;">By Masab</h2>          
+        </div> 
+        <div class="time">
+            <h2 class="t">Time </h2>
+        <h2 id="min">2:</h2>
+        <h2 id="sec">59</h2>
+        </div>
+    </div>
+   
+<div class="main2">
+
+    <div class="q">
+        <h3>Q1: Who is the founder of Pakistan ?</h3>
+        <input type="radio" name="a" id="">  <label for="">Liaqat ALi Khan</label> <br>
+        <input onclick="check()" type="radio" name="a" id="ans1">  <label for="">Muhammad Ali Jinnah</label> <br>
+        <input type="radio" name="a" id="">  <label for="">Johny Sins</label> <br>
+    </div>
+
+    <div class="q">
+        <h3>Q1: Who is the founder of Pakistan ?</h3>
+        <input type="radio" name="a" id="">  <label for="">Liaqat ALi Khan</label> <br>
+        <input onclick="check()" type="radio" name="a" id="ans1">  <label for="">Muhammad Ali Jinnah</label> <br>
+        <input type="radio" name="a" id="">  <label for="">Johny Sins</label> <br>
+    </div>
+
+    <div class="q">
+        <h3>Q2: Karachi as known as ?</h3>
+       <input type="radio" name="b" id="">  <label for="">City of beauty</label> <br>
+       <input type="radio" name="b" id="">  <label for="">City of money</label> <br>
+       <input onclick="check2()" type="radio" name="b" id="ans2">  <label for="">City of lights</label> <br>
+   </div>
+
+   <div class="q">
+    <h3>Q3: Select right spelling in given below ?</h3>
+   <input type="radio" name="c" id="">  <label for="">Enterval</label> <br>
+   <input onclick="check3()" type="radio" name="c" id="ans3">  <label for="">Interval</label> <br>
+   <input type="radio" name="c" id="">  <label for="">Entarvel</label> <br>
+</div>
+
+<div class="q">
+    <h3>Q4:What is the meaning of "injury" ?</h3>
+   <input onclick="check4()" type="radio" name="d" id="ans4">  <label for="">Illness</label> <br>
+   <input type="radio" name="d" id="">  <label for="">Strong</label> <br>
+   <input type="radio" name="d" id="">  <label for="">Non of these</label> <br>
+</div>
+
+<div class="q">
+    <h3>Q5: Ice is the solid form of ?</h3>
+   <input type="radio" name="e" id="">  <label for="">Cream</label> <br>
+   <input type="radio" name="e" id="">  <label for="">Pop</label> <br>
+   <input onclick="check5()" type="radio" name="e" id="ans5">  <label for="">Water</label> <br>
+</div>
+
+<div class="q">
+    <h3>Q6: The real actor who perform "ashiq banaya" song ?</h3>
+   <input type="radio" name="f" id="">  <label for="">Umer Sharif</label> <br>
+   <input  onclick="check6()" type="radio" name="f" id="ans6">  <label for="">Imran Hashmi</label> <br>
+   <input type="radio" name="f" id="">  <label for="">Tigor Shroff</label> <br>
+</div>
+
+<div class="q">
+    <h3>Q7: Mobiles filters is very important for ?</h3>
+   <input onclick="check7()" type="radio" name="g" id="ans7">  <label for="">Social girls</label> <br>
+   <input type="radio" name="g" id="">  <label for="">Smart boys</label> <br>
+   <input type="radio" name="g" id="">  <label for="">both</label> <br>
+</div>
+</div>
+</div>
+
+<div class="end">
+<p><span>Notice:</span> kindly recheck your answers before submit...</p>
+
+<button id="btn" onclick="foo()" class="btn" type="submit">Submit</button>
+</div>
+
+
+
+<script src="./app.js"></script>
+
+    <script>
+
+
+///
+
+
+
+
+
+
+
+
+
+
+/////
+
+
+alert("Don't refresh your browser")
+
+var jsMin = 2
+var jsSec = 59
+var min = document.getElementById("min").innerHTML
+var sec = document.getElementById("sec").innerHTML
+var interval;
+
+
+interval = setInterval(function(){
+    jsSec --
+    document.getElementById("sec").innerHTML = jsSec
+    if(jsSec == 0){
+        jsMin --
+        document.getElementById("min").innerHTML = jsMin + ":" 
+        jsSec = 59
+    }
+
+    else if(jsMin == 0){
+        // jsSec == 0
+        // document.getElementById("min").innerHTML = jsMin
+        jsSec = 0
+        jsMin = 0
+        clearInterval(interval)
+        document.getElementById("min").innerHTML = 0 + ":"
+        document.getElementById("sec").innerHTML = 0 + "0"
+
+        // sec = 0
+    }
+}, 1000)
+
+//// end time function
+
+// check section
+
+var ans1 = 0
+var ans2 = 0
+var ans3 = 0
+var ans4 = 0
+var ans5 = 0
+var ans6 = 0
+var ans7 = 0
+var add = 0
+
+function check(){
+    ans1 = 1
+    console.log(ans1)
+}
+function check2(){
+    ans2 = 1
+    console.log(ans2)
+}
+function check3(){
+    ans3 = 1
+    console.log(ans3)
+}
+function check4(){
+    ans4 = 1
+    console.log(ans4)
+}
+function check5(){
+    ans5 = 1
+    console.log(ans5)
+}
+function check6(){
+    ans6 = 1
+    console.log(ans6)
+}
+function check7(){
+    ans7 = 1
+    console.log(ans7)
+}
+
+// end check section
+
+var add = 0
+function foo(){
+    add = ans1 + ans2 + ans3 + ans4 + ans5 + ans6 + ans7
+    console.log(add)
+    if(add == 0){
+        alert("Test to attempt karo...")
+    }
+    else if(add == 7){
+        document.writeln('<h1 style="color: blue;">congratulations you get 100% with "A" grade</h1>')
+    }
+    else if(add == 6){
+        document.writeln('<h1 style="color: blue;">congratulations you get 90% with "A" grade</h1>')
+    }else if(add == 5){
+        document.writeln('<h1 style="color: blue;">congratulations you get 80% with "A" grade</h1>')
+    }else if(add == 4){
+        document.writeln('<h1 style="color: blue;">congratulations you get 70% with "B" grade</h1>')
+    }else if(add == 3){
+        document.writeln('<h1 style="color: blue;">congratulations you get 60% with "C" grade</h1>')
+    }else if(add == 2){
+        document.writeln('<h1 style="color: blue;">congratulations you get 50% with "D" grade</h1>')
+    }else if(add == 1){
+        document.writeln('<h1 style="color: blue;"> Oops! you are failed</h1>')
+    }
+}
+
+
+    </script>
+
+
+
+
+    <!-- <script src="./app.js"></script> -->
+</body>
+</html>

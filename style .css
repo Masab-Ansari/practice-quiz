@@ -1,0 +1,142 @@
+.q li{
+    font-size: 30px;
+    list-style-type: decimal;
+    margin-bottom: 10px;
+}
+.q{
+    font-size: 20px;
+}
+.q input{
+    margin-left: 30px;
+}
+
+.main{
+    background-color: whitesmoke;
+    display: flex;
+    height: 200px;
+}
+.time{
+    /* background-color: blue; */
+    display: flex;
+    width: 10%;
+    align-items: end;
+    justify-content: end;
+    margin-top: 40px;
+    margin-right: 10px;
+    padding: 0px;
+}
+.t{
+    margin-right: 5px;
+}
+.heading{
+    width: 90%;
+    text-align: center;
+    font-size: 25px;
+}
+.heading h1{
+    text-decoration: underline;
+    text-shadow: 2px 10px 5px black;
+    margin-left: 60px;
+}
+.main2{
+    background-color: whitesmoke;
+}
+.main4{
+    background-color: whitesmoke;
+}
+p{
+    color: red;
+}
+.end{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.btn{
+    height: 40px;
+    width: 100px;
+    font-size: large;
+    background-color: gray;
+    color: black;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 2px 2px 2px black;
+}
+input:hover{
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: black;
+    color: white;
+}
+
+/* //////jscksmcsc */
+
+
+.main3{
+    background-color: gray;
+    width: 100%;
+    border-style: groove;
+    align-items: center;
+    align-content: center;
+    margin: auto;
+
+}
+.form{
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 70%;
+    margin: auto;
+    
+}
+.form h1{
+    font-style: italic;
+    text-decoration: underline;
+    text-shadow: 2px 2px 8px  black;
+    font-size: 50px;
+}
+.form .inp1{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+.form .inp2{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 4px;
+}.form .inp3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+.input{
+    margin-top: 0px;
+    font-size: 20px;
+}
+.form label{
+    font-size: 20px;
+}
+.form button{
+    margin-top: 20px;
+    height: 40px;
+    width: 100px;
+    margin-bottom: 20px;
+    background-color: blue;
+    color: white;
+    border-radius: 50px;
+    font-weight: bolder;
+    font-size:large;
+}
+button:hover{
+    cursor: pointer;
+    background-color: black;
+}
